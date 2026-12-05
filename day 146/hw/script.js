@@ -3,6 +3,7 @@
 // 2. map-ით ყველა რიცხვი გაამრავლე 3-ზე.
 // 3. forEach-ით დაბეჭდე ყველა რიცხვი და მიუწერე "Even" ან "Odd".
 // 4. findIndex-ით იპოვე რიცხვის 67 ინდექსი.
+
 // let numbers = [12, 45, 8, 23, 67, 90, 34, 15, 52, 100]
 // let newNum = numbers.filter(num => num > 30)
 // let muNumbers = newNum.map(num => num * 3)
@@ -30,13 +31,13 @@
 // 2. map-ით ყველა ქულას დაუმატე 10.
 // 3. forEach-ით დაბეჭდე თითოეული ქულა და მიუწერე "Passed" ან "Failed" (50 არის გამსვლელი ქულა).
 // 4. findIndex-ით იპოვე პირველი ქულის ინდექსი, რომელიც 100-ის ტოლია.
-// let scores = [45, 90, 67, 32, 100, 78, 55, 88, 20]
-// let newScores = scores.filter(score => score > 60)
-// let muScores = newScores.map(score => score + 10)
-// let index = scores.findIndex(score => score === 100)
-// console.log(newScores)
-// console.log(muScores)
-// console.log(index)
+let scores = [45, 90, 67, 32, 100, 78, 55, 88, 20]
+let newScores = scores.filter(score => score > 60)
+let muScores = newScores.map(score => score + 10)
+let index = scores.findIndex(score => score === 100)
+console.log(newScores)
+console.log(muScores)
+console.log(index)
 
 
 // 4)let numbers = [3, 7, 12, 18, 21, 25, 30, 35, 40, 50]
