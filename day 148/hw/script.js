@@ -25,28 +25,28 @@
 // 8. every()-ის გამოყენებით შეამოწმეთ, ყველა პროდუქტის რაოდენობა 0-ზე მეტია თუ არა.
 // 9. საბოლოოდ, გამოიტანეთ ყველა მიღებული შედეგი კონსოლში.
 
-// let products = ["Laptop", "Phone", "Tablet", "Headphones", "Monitor", "Keyboard", "Mouse", "Smartwatch"]
-// let prices = [2500, 1200, 800, 150, 900, 100, 50, 300]
-// let quantities = [5, 12, 3, 20, 0, 15, 30, 8]
+let products = ["Laptop", "Phone", "Tablet", "Headphones", "Monitor", "Keyboard", "Mouse", "Smartwatch"]
+let prices = [2500, 1200, 800, 150, 900, 100, 50, 300]
+let quantities = [5, 12, 3, 20, 0, 15, 30, 8]
 
-// forEach((product, index) => {
-//     console.log(`Product: ${product}, Price: ${prices[index]}, Quantity: ${quantities[index]}`)
-// })
+products.forEach((product, index) => {
+    console.log(`Product: ${product}, Price: ${prices[index]}, Quantity: ${quantities[index]}`)
+})
 
-// let iP = prices.map(price => price * 1.15)
-// let eP = products.filter((product, index) => prices[index] > 500)
-// let aP = products.filter((product, index) => quantities[index] > 5)
-// let fP = products.find((product, index) => prices[index] > 1000)
-// let oI = products.findIndex((product, index) => quantities[index] === 0)
-// let hP = prices.some(price => price > 2000)
-// let aS = quantities.every(quantity => quantity > 0)
-// console.log(iP)
-// console.log(eP)
-// console.log(aP)
-// console.log(fP)
-// console.log(oI)
-// console.log(hP)
-// console.log(aS)
+let iP = prices.map(price => price * 1.15)
+let eP = products.filter((product, index) => prices[index] > 500)
+let aP = products.filter((product, index) => quantities[index] > 5)
+let fP = products.find((product, index) => prices[index] > 1000)
+let oI = products.findIndex((product, index) => quantities[index] === 0)
+let hP = prices.some(price => price > 2000)
+let aS = quantities.every(quantity => quantity > 0)
+console.log(iP)
+console.log(eP)
+console.log(aP)
+console.log(fP)
+console.log(oI)
+console.log(hP)
+console.log(aS)
 
 // 2)let students = [
 //   "Goga",
@@ -134,7 +134,7 @@
 // let availableSeats = [0, 12, 5, 20, 8, 3, 15, 0]
 // let ratings = [9.2, 8.8, 7.9, 7.5, 8.4, 8.6, 8.1, 9.0]
 
-// forEach((movie, index) => {
+// movies.forEach((movie, index) => {
 //     console.log(`Movie: ${movie}, Price: ${prices[index]}, Available Seats: ${availableSeats[index]}, Rating: ${ratings[index]}`)
 // })
 // let iP = prices.map(price => price * 1.2)
@@ -187,7 +187,7 @@
 // let points = [75, 68, 82, 70, 65, 77, 60, 73]
 // let goals = [60, 55, 72, 58, 49, 63, 52, 57]
 // let wins = [24, 21, 26, 22, 20, 23, 18, 22]
-// forEach((team, index) => {
+// teams.forEach((team, index) => {
 //     console.log(`Team: ${team}, Points: ${points[index]}, Goals: ${goals[index]}, Wins: ${wins[index]}`)
 // })
 // let bP = points.map(point => point + 3)
@@ -242,7 +242,7 @@
 // let ratings = [9.0, 9.5, 8.2, 7.8, 8.7, 7.5, 8.9, 9.3]
 // let downloads = [1000, 950, 2000, 800, 1500, 3000, 600, 750]
 
-// forEach((game, index) => {
+// gmes.forEach((game, index) => {
 //     console.log(`Game: ${game}, Price: ${prices[index]}, Rating: ${ratings[index]}, Downloads: ${downloads[index]}`)
 // })
 // let iR = ratings.map(rating => rating + 0.5)
