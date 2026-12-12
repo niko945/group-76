@@ -48,23 +48,22 @@
 // 5. გამოიტანეთ საკონტაქტო ნომერი.
 // გამოიყენეთ ორივე ტიპის წვდომა — Dot და Bracket Notation.
 
-// let school = {
-//     name: "Tbilisi Public School",
-//     address: "568 Rustaveli Ave, Tbilisi",
-//     "school name": "Tbilisi Public School",
-//     "school address": "568 Ristaveli Ave, Tbilisi",
-//     students: 420,
-//     "students count": 420,
-//     "is private": false,
-//     "contact number": "+995 123 456 789",
-// }
+let school = {
+    name: "Tbilisi Public School",
+    address: "568 Rustaveli Ave, Tbilisi",
+    "school name": "Tbilisi Public School",
+    "school address": "568 Ristaveli Ave, Tbilisi",
+    students: 420,
+    "students count": 420,
+    "is private": false,
+    "contact number": "+995 123 456 789",
+}
 
-
-// console.log(school.name)
-// console.log(school.address)
-// console.log(school.students)
-// console.log(school["is private"])
-// console.log(school["contact number"])
+console.log(school.name)
+console.log(school.address)
+console.log(school.students)
+console.log(school["is private"])
+console.log(school["contact number"])
 
 // 3)შექმენით ობიექტი computer, რომელსაც ექნება შემდეგი Key-ები:
 // - brand
